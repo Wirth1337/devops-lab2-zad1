@@ -1,2 +1,4 @@
-"# devops-lab2-zad1" 
-"- hotfix applied" 
+# devops-lab2-zad1
+- hotfix applied
+hehe
+
